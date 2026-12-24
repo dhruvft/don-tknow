@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Sister ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff8fb;
+    color: #493746;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #ed8eb5;
+    --dark: #53374c;
+    --light: #fff0f6;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,248,251,.9);
+    backdrop-filter: blur(12px);
+    z-index: 100;
+    border-bottom: 1px solid #f5dce8;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #c45e8b;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 100vh;
+    padding: 120px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+    radial-gradient(circle at top left,#ffe0ec,transparent 45%),
+    radial-gradient(circle at bottom right,#eadfff,transparent 45%),
+    #fff8fb;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform:scale(1);}
+    50% {transform:scale(1.15);}
+}
+
+.tag {
+    background: #ffe4ef;
+    padding: 9px 20px;
+    border-radius: 30px;
+    color: #b44e7b;
+    margin: 20px 0;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(40px,7vw,75px);
+    color: #59364e;
+    line-height: 1.15;
+    max-width: 850px;
+}
+
+.hero h1 span {
+    color: #df7ca7;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.9;
+    font-size: 17px;
+    color: #796475;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(120deg,#e88bb3,#b98bdc);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 8px 25px #dca0bf55;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #dca0bf88;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(30px,5vw,45px);
+    color: var(--dark);
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #977f91;
+    max-width: 650px;
+    line-height: 1.8;
+    margin: 0 auto 45px;
+}
+
+.message-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px #8e587018;
+    line-height: 2;
+    font-size: 16px;
+    border: 1px solid #f8e5ed;
+}
+
+.message-card p {
+    margin-bottom: 22px;
+}
+
+.message-card h3 {
+    color: #cf7099;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.highlight {
+    color: #cf7099;
+    font-weight: bold;
+}
+
+.memories {
+    background: linear-gradient(135deg,#fff0f6,#f6efff);
+}
+
+.grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.memory-card {
+    padding: 30px 22px;
+    background: white;
+    text-align: center;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px #8e587018;
+    transition: .3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-7px);
+}
+
+.memory-card .emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.memory-card h3 {
+    color: #bd6b91;
+    margin-bottom: 12px;
+}
+
+.memory-card p {
+    font-size: 14px;
+    color: #887687;
+    line-height: 1.8;
+}
+
+.promise {
+    background: white;
+}
+
+.promise-list {
+    max-width: 750px;
+    margin: auto;
+}
+
+.promise-item {
+    padding: 20px;
+    margin: 15px 0;
+    background: #fff5f9;
+    border-radius: 15px;
+    line-height: 1.8;
+    border-left: 4px solid #df8db1;
+}
+
+.promise-item strong {
+    color: #bd6b91;
+}
+
+.final {
+    text-align: center;
+    background: linear-gradient(135deg,#ffe8f1,#eee5ff);
+    padding: 110px 20px;
+}
+
+.final h2 {
+    font-size: clamp(35px,6vw,58px);
+    color: #59364e;
+    margin-bottom: 25px;
+}
+
+.final p {
+    max-width: 650px;
+    margin: auto auto 30px;
+    line-height: 2;
+    color: #786277;
+    font-size: 17px;
+}
+
+#response {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #bd638f;
+    font-weight: bold;
+    min-height: 35px;
+}
+
+footer {
+    background: #53374c;
+    color: #fceaf2;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* Floating hearts */
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 200;
+    opacity: .7;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    top: -15px;
+    width: 10px;
+    height: 14px;
+    z-index: 999;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:700px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 12px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .message-card {
+        padding: 25px;
+        font-size: 15px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+}
+
+@media(max-width:390px) {
+    nav a {
+        font-size: 11px;
+        margin-left: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">For My Sister ❤️</div>
+    <div>
+        <a href="#apology">My Apology</a>
+        <a href="#promises">Promises</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="heart">❤️</div>
+
+    <div class="tag">A LETTER FROM YOUR BROTHER</div>
+
+    <h1>I'm Truly <span>Sorry.</span></h1>
+
+    <p>
+        Sometimes the people we love the most are the ones
+        we unintentionally hurt the most. And I know that
+        I've made mistakes that I should never have made.
+        This little website is my way of telling you
+        something that I should have said a long time ago.
+    </p>
+
+    <a href="#apology" class="btn">Read My Heart ❤️</a>
+</header>
+
+<!-- APOLOGY -->
+<section id="apology">
+
+    <h2 class="section-title">A Message From My Heart</h2>
+
+    <p class="subtitle">
+        Please read this whenever you feel ready.
+        Every word here comes from a sincere place.
+    </p>
+
+    <div class="message-card">
+
+        <h3>Dear Sister, ❤️</h3>
+
+        <p>
+            First of all, I want to say that I am genuinely
+            sorry. Not just for one particular thing, but
+            for all the times I've hurt you, upset you,
+            disappointed you, or made you feel like your
+            feelings didn't matter.
+        </p>
+
+        <p>
+            I know that sometimes I behave in ways I shouldn't.
+            Sometimes I say things without thinking, sometimes
+            I act stubborn, and sometimes I don't realise
+            how much my words or actions can affect you.
+            But that doesn't make any of it okay.
+        </p>
+
+        <p>
+            You never deserved to be treated badly by me.
+            You deserve kindness, respect, patience and
+            understanding. Especially from someone who is
+            supposed to be there for you.
+        </p>
+
+        <p>
+            I know that simply saying "sorry" cannot erase
+            everything that happened. I cannot go back and
+            change the moments when I made you sad. I wish
+            I could handle some situations differently,
+            choose better words and understand you more.
+        </p>
+
+        <p>
+            But I want you to know that <span class="highlight">
+            hurting you was never something I should have
+            taken lightly.</span> Your feelings matter.
+            Your happiness matters. And our relationship
+            matters to me more than my ego.
+        </p>
+
+        <p>
+            Maybe I don't always express my affection properly.
+            Maybe I don't always show how much I appreciate
+            having you in my life. But that doesn't mean
+            I don't value you.
+        </p>
+
+        <p>
+            You're not just my sister. You're someone who
+            is a permanent part of my life, someone whose
+            presence has its own importance. We may argue,
+            disagree, annoy each other and sometimes fail
+            to understand one another, but I never want
+            those things to become reasons for us to drift apart.
+        </p>
+
+        <p>
+            I am sorry for every unnecessary argument,
+            every careless word, every time I ignored
+            your feelings, and every moment I could have
+            been more understanding but wasn't.
+        </p>
+
+        <p>
+            I don't expect you to forget everything
+            immediately. I don't expect one apology to
+            magically fix everything. I just hope that
+            with time, my actions can show you that
+            I genuinely want to become a better brother.
+        </p>
+
+        <p>
+            <span class="highlight">
+            You deserve a brother who listens before reacting,
+            understands before judging, and respects you
+            even when you both disagree.</span>
+            I want to work towards being that brother.
+        </p>
+
+        <p>
+            Thank you for being my sister. Thank you for
+            being part of my life, even through the difficult
+            moments. I might not say it enough, but I am
+            grateful for you.
+        </p>
+
+        <p>
+            I love you, sister. And from the bottom of my
+            heart, I am truly, genuinely sorry.
+        </p>
+
+        <p>
+            With love,<br>
+            <span class="highlight">Your Brother ❤️</span>
+        </p>
+
+    </div>
+</section>
+
+<!-- APPRECIATION -->
+<section class="memories">
+
+    <h2 class="section-title">Things I Want You To Know</h2>
+
+    <p class="subtitle">
+        A few things that I may not say often,
+        but that I truly mean.
+    </p>
+
+    <div class="grid">
+
+        <div class="memory-card">
+            <div class="emoji">🌷</div>
+            <h3>You Matter</h3>
+            <p>
+                Your feelings, thoughts and opinions
+                are important. You deserve to be heard
+                and understood.
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <div class="emoji">🫶</div>
+            <h3>I'm Grateful</h3>
+            <p>
+                Having you as my sister is something
+                I should appreciate more often.
+                Thank you for being you.
+            </p>
+        </div>
+
+        <div class="memory-card">
+            <div class="emoji">❤️</div>
+            <h3>I Care About You</h3>
+            <p>
+                Even when we argue or disagree,
+                I still care about you and
+                our relationship.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROMISES -->
+<section class="promise" id="promises">
+
+    <h2 class="section-title">My Promises To You</h2>
+
+    <p class="subtitle">
+        I don't want this to be just another apology.
+        I want my actions to reflect my words.
+    </p>
+
+    <div class="promise-list">
+
+        <div class="promise-item">
+            ❤️ <strong>I promise to listen more.</strong>
+            I will try to understand what you're saying
+            instead of immediately reacting.
+        </div>
+
+        <div class="promise-item">
+            🌸 <strong>I promise to respect your feelings.</strong>
+            Even when we disagree, I will try to be
+            more considerate of how you feel.
+        </div>
+
+        <div class="promise-item">
+            🫶 <strong>I promise to control my words.</strong>
+            I will try not to say hurtful things
+            just because I am angry.
+        </div>
+
+        <div class="promise-item">
+            🌷 <strong>I promise to take responsibility.</strong>
+            I won't make excuses when I make a mistake.
+            I will try to acknowledge it and improve.
+        </div>
+
+        <div class="promise-item">
+            💗 <strong>I promise to appreciate you more.</strong>
+            I don't want to take your presence
+            or our relationship for granted.
+        </div>
+
+        <div class="promise-item">
+            ✨ <strong>I promise to show change through actions.</strong>
+            I know trust is built over time, and
+            I am willing to put in that effort.
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="final">
+
+    <div class="heart">💗</div>
+
+    <h2>Can We Start Again?</h2>
+
+    <p>
+        I know I cannot demand forgiveness, and I don't
+        want you to feel pressured to forgive me.
+        Take all the time you need.
+
+        I just want you to know that this apology is
+        genuine. I don't want to keep repeating the same
+        mistakes and saying sorry afterwards.
+
+        I want to become someone you can feel comfortable
+        talking to, laughing with, trusting and sharing
+        things with.
+
+        No matter how many disagreements we have,
+        I hope we never forget that we're family
+        and that we can always try to understand each other.
+
+        Thank you for reading this.
+        I love you, sis. ❤️
+    </p>
+
+    <button class="btn" onclick="forgive()">I Read Your Message ❤️</button>
+
+    <div id="response"></div>
+
+</section>
+
+<footer>
+    Made with love, sincerity and a little regret. ❤️
+    <br>
+    From your brother, who is trying to become better.
+    <br>
+    Always your brother. ♾️
+</footer>
+
+<script>
+
+// Confetti animation
+function launchConfetti() {
+
+    const colors = [
+        "#ff8eb5",
+        "#d8a4ff",
+        "#ffcf70",
+        "#ffb3c8",
+        "#a8d8ff",
+        "#b8e6c8"
+    ];
+
+    for (let i = 0; i < 130; i++) {
+
+        const piece = document.createElement("div");
+        piece.className = "confetti";
+
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.background =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        piece.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(() => piece.remove(), 6000);
+    }
+}
+
+// Final button
+function forgive() {
+
+    launchConfetti();
+
+    document.getElementById("response").innerHTML =
+        "Thank you for reading, sis. ❤️<br>" +
+        "You mean more to me than words can explain. 🫶";
+}
+
+// Floating hearts
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+
+    const hearts = ["❤️","💗","💕","💖","🌸"];
+
+    heart.innerHTML =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (7 + Math.random() * 6) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 13000);
+}
+
+setInterval(createHeart, 1500);
+
+</script>
+
+</body>
+</html>
