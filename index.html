@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +15,12 @@
     scroll-behavior: smooth;
 }
 
+:root {
+    --pink: #ed8eb5;
+    --dark: #53374c;
+    --light: #fff0f6;
+}
+
 body {
     font-family: 'Segoe UI', sans-serif;
     background: #fff8fb;
@@ -21,12 +28,7 @@ body {
     overflow-x: hidden;
 }
 
-:root {
-    --pink: #ed8eb5;
-    --dark: #53374c;
-    --light: #fff0f6;
-}
-
+/* NAVIGATION */
 nav {
     position: fixed;
     top: 0;
@@ -54,6 +56,7 @@ nav a {
     font-size: 14px;
 }
 
+/* HERO */
 .hero {
     min-height: 100vh;
     padding: 120px 20px 70px;
@@ -127,6 +130,7 @@ nav a {
     box-shadow: 0 12px 30px #dca0bf88;
 }
 
+/* GENERAL SECTIONS */
 section {
     padding: 90px 8%;
 }
@@ -146,6 +150,7 @@ section {
     margin: 0 auto 45px;
 }
 
+/* APOLOGY MESSAGE */
 .message-card {
     max-width: 850px;
     margin: auto;
@@ -173,6 +178,7 @@ section {
     font-weight: bold;
 }
 
+/* APPRECIATION CARDS */
 .memories {
     background: linear-gradient(135deg,#fff0f6,#f6efff);
 }
@@ -214,137 +220,7 @@ section {
     line-height: 1.8;
 }
 
-.promise {
-    background: white;
-}
-
-.promise-list {
-    max-width: 750px;
-    margin: auto;
-}
-
-.promise-item {
-    padding: 20px;
-    margin: 15px 0;
-    background: #fff5f9;
-    border-radius: 15px;
-    line-height: 1.8;
-    border-left: 4px solid #df8db1;
-}
-
-.promise-item strong {
-    color: #bd6b91;
-}
-
-.final {
-    text-align: center;
-    background: linear-gradient(135deg,#ffe8f1,#eee5ff);
-    padding: 110px 20px;
-}
-
-.final h2 {
-    font-size: clamp(35px,6vw,58px);
-    color: #59364e;
-    margin-bottom: 25px;
-}
-
-.final p {
-    max-width: 650px;
-    margin: auto auto 30px;
-    line-height: 2;
-    color: #786277;
-    font-size: 17px;
-}
-
-#response {
-    margin-top: 30px;
-    font-size: 22px;
-    color: #bd638f;
-    font-weight: bold;
-    min-height: 35px;
-}
-
-footer {
-    background: #53374c;
-    color: #fceaf2;
-    text-align: center;
-    padding: 30px 15px;
-    line-height: 2;
-    font-size: 13px;
-}
-
-/* Floating hearts */
-.floating-heart {
-    position: fixed;
-    bottom: -30px;
-    pointer-events: none;
-    animation: floatUp linear forwards;
-    z-index: 200;
-    opacity: .7;
-}
-
-@keyframes floatUp {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-/* Confetti */
-.confetti {
-    position: fixed;
-    top: -15px;
-    width: 10px;
-    height: 14px;
-    z-index: 999;
-    pointer-events: none;
-    animation: fall linear forwards;
-}
-
-@keyframes fall {
-    to {
-        transform: translateY(110vh) rotate(720deg);
-        opacity: 0;
-    }
-}
-
-@media(max-width:700px) {
-    nav {
-        padding: 15px 5%;
-    }
-
-    nav a {
-        margin-left: 9px;
-        font-size: 12px;
-    }
-
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 70px 6%;
-    }
-
-    .message-card {
-        padding: 25px;
-        font-size: 15px;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-}
-
-@media(max-width:390px) {
-    nav a {
-        font-size: 11px;
-        margin-left: 5px;
-    }
-}
-    
 /* BEAUTIFUL MEMORY GALLERY */
-
 .memories-gallery {
     padding: 100px 7%;
     background: linear-gradient(
@@ -448,7 +324,131 @@ footer {
     line-height: 1.9;
 }
 
+/* PROMISES */
+.promise {
+    background: white;
+}
+
+.promise-list {
+    max-width: 750px;
+    margin: auto;
+}
+
+.promise-item {
+    padding: 20px;
+    margin: 15px 0;
+    background: #fff5f9;
+    border-radius: 15px;
+    line-height: 1.8;
+    border-left: 4px solid #df8db1;
+}
+
+.promise-item strong {
+    color: #bd6b91;
+}
+
+/* FINAL MESSAGE */
+.final {
+    text-align: center;
+    background: linear-gradient(135deg,#ffe8f1,#eee5ff);
+    padding: 110px 20px;
+}
+
+.final h2 {
+    font-size: clamp(35px,6vw,58px);
+    color: #59364e;
+    margin-bottom: 25px;
+}
+
+.final p {
+    max-width: 650px;
+    margin: auto auto 30px;
+    line-height: 2;
+    color: #786277;
+    font-size: 17px;
+}
+
+#response {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #bd638f;
+    font-weight: bold;
+    min-height: 35px;
+}
+
+/* FOOTER */
+footer {
+    background: #53374c;
+    color: #fceaf2;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* FLOATING HEARTS */
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 200;
+    opacity: .7;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* CONFETTI */
+.confetti {
+    position: fixed;
+    top: -15px;
+    width: 10px;
+    height: 14px;
+    z-index: 999;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
 @media(max-width:750px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 12px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .message-card {
+        padding: 25px;
+        font-size: 15px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
     .memories-gallery {
         padding: 75px 6%;
     }
@@ -476,6 +476,11 @@ footer {
 }
 
 @media(max-width:400px) {
+    nav a {
+        font-size: 11px;
+        margin-left: 5px;
+    }
+
     .photo-grid {
         grid-template-columns: 1fr;
     }
@@ -489,16 +494,13 @@ footer {
 </head>
 
 <body>
+
+<!-- NAVIGATION -->
 <nav>
-    <div class="logo">For My Sister ❤️</div>
-    <div>
-        <a href="#apology">My Apology</a>
-        <a href="#promises">Promises</a>
-    </div>
-</nav>
     <div class="logo">For My Tai ❤️</div>
     <div>
         <a href="#apology">My Apology</a>
+        <a href="#gallery">Memories</a>
         <a href="#promises">Promises</a>
     </div>
 </nav>
@@ -506,7 +508,6 @@ footer {
 <!-- HERO -->
 <header class="hero">
     <div class="heart">❤️</div>
-
     <div class="tag">A LETTER FROM YOUR BROTHER</div>
 
     <h1>I'm Truly <span>Sorry.</span></h1>
@@ -568,7 +569,8 @@ footer {
         </p>
 
         <p>
-            But I want you to know that <span class="highlight">
+            But I want you to know that
+            <span class="highlight">
             hurting you was never something I should have
             taken lightly.</span> Your feelings matter.
             Your happiness matters. And our relationship
@@ -582,7 +584,7 @@ footer {
             I don't value you.
         </p>
 
-        <p> 
+        <p>
             Sometimes I think about all the memories we've made
             together, the random conversations, the silly arguments,
             the laughter over the smallest things and all those
@@ -629,7 +631,7 @@ footer {
             feel alone when you need someone. I want to be a
             brother you can talk to without hesitation, someone
             who respects your feelings and makes you feel valued.
- 
+
             I know becoming better doesn't happen just by writing
             a few paragraphs on a website. It takes consistency,
             patience and real effort. And that's what I want
@@ -640,7 +642,7 @@ footer {
 
         <p>
             With love,<br>
-            <span class="highlight">Your Brother ❤️</span>
+            <span class="highlight">Tuza lahan Bhau ❤️</span>
         </p>
 
     </div>
@@ -707,7 +709,7 @@ footer {
     <div class="photo-grid">
 
         <div class="photo-card">
-            <img src="images/memory1.webp" alt="A special memory">
+            <img src="memory1.webp.jpeg" alt="A special memory">
             <div class="photo-caption">
                 <span>01 · A beautiful moment</span>
                 <h3>Simply you ❤️</h3>
@@ -715,7 +717,7 @@ footer {
         </div>
 
         <div class="photo-card">
-            <img src="images/memory2.webp" alt="A lovely memory">
+            <img src="memory2.webp.jpeg" alt="A lovely memory">
             <div class="photo-caption">
                 <span>02 · A little happiness</span>
                 <h3>Keep shining ✨</h3>
@@ -723,7 +725,7 @@ footer {
         </div>
 
         <div class="photo-card">
-            <img src="images/memory3.webp" alt="Brother and sister together">
+            <img src="memory3.webp.jpeg" alt="A special moment together">
             <div class="photo-caption">
                 <span>03 · Together</span>
                 <h3>My favourite bond 🫶</h3>
@@ -731,7 +733,7 @@ footer {
         </div>
 
         <div class="photo-card">
-            <img src="images/memory4.webp" alt="A cherished memory">
+            <img src="memory4.webp.jpeg" alt="A cherished memory">
             <div class="photo-caption">
                 <span>04 · A precious memory</span>
                 <h3>Always special 💗</h3>
@@ -739,7 +741,7 @@ footer {
         </div>
 
         <div class="photo-card">
-            <img src="images/memory5.webp" alt="A lovely portrait">
+            <img src="memory5.webp.jpeg" alt="A lovely portrait">
             <div class="photo-caption">
                 <span>05 · A little reminder</span>
                 <h3>One of a kind 🌷</h3>
@@ -747,7 +749,7 @@ footer {
         </div>
 
         <div class="photo-card">
-            <img src="images/memory6.webp" alt="Brother and sister school memory">
+            <img src="memory6.webp.jpeg" alt="A special memory">
             <div class="photo-caption">
                 <span>06 · Our journey</span>
                 <h3>Memories forever ♾️</h3>
@@ -824,7 +826,7 @@ footer {
 
     <div class="heart">💗</div>
 
-    <h2> Extras !</h2>
+    <h2>Extras !</h2>
 
     <p>
         I know I cannot demand forgiveness, and I don't
@@ -847,12 +849,15 @@ footer {
         Love you, Taii. ❤️
     </p>
 
-    <button class="btn" onclick="forgive()">I Read Your Message ❤️</button>
+    <button class="btn" onclick="forgive()">
+        I Read Your Message ❤️
+    </button>
 
     <div id="response"></div>
 
 </section>
 
+<!-- FOOTER -->
 <footer>
     Made with love, sincerity and a little regret. ❤️
     <br>
@@ -863,7 +868,7 @@ footer {
 
 <script>
 
-// Confetti animation
+// CONFETTI ANIMATION
 function launchConfetti() {
 
     const colors = [
@@ -881,6 +886,7 @@ function launchConfetti() {
         piece.className = "confetti";
 
         piece.style.left = Math.random() * 100 + "vw";
+
         piece.style.background =
             colors[Math.floor(Math.random() * colors.length)];
 
@@ -896,7 +902,7 @@ function launchConfetti() {
     }
 }
 
-// Final button
+// FINAL BUTTON
 function forgive() {
 
     launchConfetti();
@@ -906,7 +912,7 @@ function forgive() {
         "You mean more to me than words can explain. 🫶";
 }
 
-// Floating hearts
+// FLOATING HEARTS
 function createHeart() {
 
     const heart = document.createElement("div");
@@ -919,7 +925,9 @@ function createHeart() {
         hearts[Math.floor(Math.random() * hearts.length)];
 
     heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
 
     heart.style.animationDuration =
         (7 + Math.random() * 6) + "s";
