@@ -342,12 +342,160 @@ footer {
         margin-left: 5px;
     }
 }
+    
+/* BEAUTIFUL MEMORY GALLERY */
+
+.memories-gallery {
+    padding: 100px 7%;
+    background: linear-gradient(
+        145deg,
+        #fff5f8,
+        #f7efff,
+        #fff8fb
+    );
+}
+
+.gallery-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.gallery-label {
+    color: #cf7ca3;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.gallery-heading h2 {
+    font-size: clamp(32px,5vw,50px);
+    color: #59364e;
+    margin: 18px 0;
+}
+
+.gallery-heading p {
+    color: #907b8c;
+    line-height: 1.9;
+}
+
+.photo-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 28px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 20px;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px #68435b18;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.photo-card:hover {
+    transform: translateY(-9px) rotate(-1deg);
+    box-shadow: 0 18px 40px #68435b25;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 310px;
+    object-fit: contain;
+    background: #fff9fc;
+    border-radius: 3px;
+}
+
+.photo-caption {
+    padding: 17px 8px 3px;
+}
+
+.photo-caption span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #c68aa6;
+}
+
+.photo-caption h3 {
+    margin-top: 8px;
+    font-size: 17px;
+    color: #65445b;
+    font-weight: 600;
+}
+
+.gallery-ending {
+    text-align: center;
+    margin: 75px auto 0;
+    max-width: 550px;
+}
+
+.gallery-ending div {
+    font-size: 45px;
+    color: #db8fb1;
+}
+
+.gallery-ending h3 {
+    font-size: 25px;
+    color: #59364e;
+    margin: 15px 0;
+}
+
+.gallery-ending p {
+    color: #907b8c;
+    line-height: 1.9;
+}
+
+@media(max-width:750px) {
+    .memories-gallery {
+        padding: 75px 6%;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 15px;
+    }
+
+    .photo-card {
+        padding: 8px 8px 14px;
+    }
+
+    .photo-card img {
+        height: 220px;
+    }
+
+    .photo-caption h3 {
+        font-size: 14px;
+    }
+
+    .photo-caption span {
+        font-size: 9px;
+    }
+}
+
+@media(max-width:400px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: auto;
+        max-height: 450px;
+    }
+}
 </style>
 </head>
 
 <body>
-
 <nav>
+    <div class="logo">For My Sister ❤️</div>
+    <div>
+        <a href="#apology">My Apology</a>
+        <a href="#promises">Promises</a>
+    </div>
+</nav>
     <div class="logo">For My Tai ❤️</div>
     <div>
         <a href="#apology">My Apology</a>
@@ -541,6 +689,83 @@ footer {
         </div>
 
     </div>
+</section>
+
+<!-- OUR MEMORIES -->
+<section class="memories-gallery" id="gallery">
+
+    <div class="gallery-heading">
+        <span class="gallery-label">A COLLECTION OF LOVE</span>
+        <h2>Our Little Memories ♡</h2>
+        <p>
+            Different moments, different memories,
+            but one bond that will always be special.
+            These are some little pieces of our story.
+        </p>
+    </div>
+
+    <div class="photo-grid">
+
+        <div class="photo-card">
+            <img src="images/memory1.webp" alt="A special memory">
+            <div class="photo-caption">
+                <span>01 · A beautiful moment</span>
+                <h3>Simply you ❤️</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/memory2.webp" alt="A lovely memory">
+            <div class="photo-caption">
+                <span>02 · A little happiness</span>
+                <h3>Keep shining ✨</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/memory3.webp" alt="Brother and sister together">
+            <div class="photo-caption">
+                <span>03 · Together</span>
+                <h3>My favourite bond 🫶</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/memory4.webp" alt="A cherished memory">
+            <div class="photo-caption">
+                <span>04 · A precious memory</span>
+                <h3>Always special 💗</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/memory5.webp" alt="A lovely portrait">
+            <div class="photo-caption">
+                <span>05 · A little reminder</span>
+                <h3>One of a kind 🌷</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/memory6.webp" alt="Brother and sister school memory">
+            <div class="photo-caption">
+                <span>06 · Our journey</span>
+                <h3>Memories forever ♾️</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="gallery-ending">
+        <div>♡</div>
+        <h3>Some memories never fade.</h3>
+        <p>
+            No matter how many times we disagree,
+            I'll always be grateful that I get to call
+            you my sister.
+        </p>
+    </div>
+
 </section>
 
 <!-- PROMISES -->
